@@ -1,0 +1,649 @@
+
+/* Main Background */
+body {
+    background: #eef2f7;
+    color: #202333;
+    font-family: Arial, sans-serif;
+}
+
+/* Top Navigation Bar */
+.topbar {
+    background: #101827;
+}
+
+.brand-dot {
+    color: #f59e0b;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, #ffffff 45%, #e0f2fe);
+    border: 1px solid #dbeafe;
+    border-radius: 18px;
+}
+
+/* Panels and Statistics */
+.panel,
+.stat-card {
+    background: #ffffff;
+    border: 1px solid #dce3ed;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(25, 30, 50, .045);
+}
+
+.stat-card {
+    padding: 18px;
+}
+
+.stat-value {
+    font-size: 1.8rem;
+    font-weight: 750;
+    margin-top: 5px;
+}
+
+/* Form */
+.form-label {
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+.form-control {
+    border-color: #cbd5e1;
+    padding: .65rem;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 .2rem rgba(37, 99, 235, .15);
+}
+
+/* Total Amount Preview */
+.total-preview {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px;
+    background: #e0f2fe;
+    border-radius: 9px;
+    color: #075985;
+}
+
+.total-preview strong {
+    font-size: 1.2rem;
+}
+
+/* Report Tools */
+.report-tools {
+    background: #f1f5f9;
+    border: 1px solid #dbe3ed;
+    border-radius: 10px;
+    padding: 13px;
+}
+
+/* Table */
+.table thead th {
+    font-size: .78rem;
+    text-transform: uppercase;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    font-size: .88rem;
+}
+
+.movie-cell {
+    font-weight: 650;
+}
+
+.subline {
+    font-size: .77rem;
+    color: #818697;
+}
+
+/* General Button Styling */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all .2s ease;
+}
+
+/* Add / Save / Primary Buttons */
+.btn-primary {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
+/* Success / Update Buttons */
+.btn-success {
+    background: #059669;
+    border-color: #059669;
+    color: #ffffff;
+}
+
+.btn-success:hover {
+    background: #047857;
+    border-color: #047857;
+    color: #ffffff;
+}
+
+/* Warning / Edit Buttons */
+.btn-warning {
+    background: #f59e0b;
+    border-color: #f59e0b;
+    color: #172033;
+}
+
+.btn-warning:hover {
+    background: #d97706;
+    border-color: #d97706;
+    color: #ffffff;
+}
+
+/* Danger / Delete / Cancel Buttons */
+.btn-danger {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+    border-color: #b91c1c;
+    color: #ffffff;
+}
+
+/* Info / Search Buttons */
+.btn-info {
+    background: #0891b2;
+    border-color: #0891b2;
+    color: #ffffff;
+}
+
+.btn-info:hover {
+    background: #0e7490;
+    border-color: #0e7490;
+    color: #ffffff;
+}
+
+/* Secondary / Reset Buttons */
+.btn-secondary {
+    background: #475569;
+    border-color: #475569;
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background: #334155;
+    border-color: #334155;
+    color: #ffffff;
+}
+
+/* Light Buttons */
+.btn-light {
+    background: #e2e8f0;
+    border-color: #cbd5e1;
+    color: #1e293b;
+}
+
+.btn-light:hover {
+    background: #cbd5e1;
+    border-color: #94a3b8;
+    color: #0f172a;
+}
+
+/* Outline Buttons */
+.btn-outline-primary {
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-outline-primary:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-outline-secondary {
+    color: #475569;
+    border-color: #64748b;
+}
+
+.btn-outline-secondary:hover {
+    background: #475569;
+    color: #ffffff;
+}
+
+/* Action Buttons in Table */
+.action-btn {
+    padding: 4px 8px;
+    font-size: .78rem;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    color: #64748b;
+}
+
+/* Responsive Design */
+@media(max-width:576px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .panel {
+        padding: 16px !important;
+    }
+}
+
+/* ===== FORCE UPDATED BUTTON COLORS ===== */
+
+/* Save Booking and all primary buttons */
+button.btn-primary,
+.btn-primary,
+#saveBtn {
+    background-color: #2563eb !important;
+    border: 1px solid #2563eb !important;
+    color: #ffffff !important;
+}
+
+/* Search buttons */
+button.btn-info,
+button.btn-outline-primary,
+.btn-info,
+.btn-outline-primary {
+    background-color: #0891b2 !important;
+    border: 1px solid #0891b2 !important;
+    color: #ffffff !important;
+}
+
+/* Edit buttons */
+button.btn-warning,
+.btn-warning {
+    background-color: #f59e0b !important;
+    border: 1px solid #f59e0b !important;
+    color: #172033 !important;
+}
+
+/* Cancel / Delete buttons */
+button.btn-danger,
+.btn-danger {
+    background-color: #dc2626 !important;
+    border: 1px solid #dc2626 !important;
+    color: #ffffff !important;
+}
+
+/* Reset buttons */
+button.btn-secondary,
+button.btn-outline-secondary,
+.btn-secondary,
+.btn-outline-secondary {
+    background-color: #475569 !important;
+    border: 1px solid #475569 !important;
+    color: #ffffff !important;
+}
+
+/* Show All button */
+#showAllBtn {
+    background-color: #7c3aed !important;
+    border: 1px solid #7c3aed !important;
+    color: #ffffff !important;
+}
+
+/* Hover effects */
+button.btn-primary:hover,
+#saveBtn:hover {
+    background-color: #1d4ed8 !important;
+}
+
+button.btn-info:hover,
+button.btn-outline-primary:hover {
+    background-color: #0e7490 !important;
+}
+
+button.btn-warning:hover {
+    background-color: #d97706 !important;
+    color: #ffffff !important;
+}
+
+button.btn-danger:hover {
+    background-color: #b91c1c !important;
+}
+
+button.btn-secondary:hover,
+button.btn-outline-secondary:hover {
+    background-color: #334155 !important;
+}
+
+#showAllBtn:hover {
+    background-color: #6d28d9 !important;
+}
+
+/* Smooth button animation */
+button {
+    transition: background-color .2s ease, color .2s ease;
+}
+
+/* Update overall page background */
+body {
+    background: #eaf0f8 !important;
+}
+
+/* Update report filter background */
+.report-tools {
+    background: #e0f2fe !important;
+    border-color: #bae6fd !important;
+}
+
+/* Search Date Button */
+#dateSearch {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border: 1px solid #2563eb !important;
+}
+
+#dateSearch:hover {
+    background-color: #1d4ed8 !important;
+    border-color: #1d4ed8 !important;
+}
+
+/* Search Movie Button */
+#movieSearch {
+    background-color: #0891b2 !important;
+    color: #ffffff !important;
+    border: 1px solid #0891b2 !important;
+}
+
+#movieSearch:hover {
+    background-color: #0e7490 !important;
+    border-color: #0e7490 !important;
+}
+
+/* Search Customer Button */
+#customerSearch {
+    background-color: #7c3aed !important;
+    color: #ffffff !important;
+    border: 1px solid #7c3aed !important;
+}
+
+#customerSearch:hover {
+    background-color: #6d28d9 !important;
+    border-color: #6d28d9 !important;
+}
+
+/* ===== PREMIUM BLUE & NAVY DASHBOARD THEME ===== */
+
+/* Main page background */
+body {
+    background: #eef2f7 !important;
+    color: #1e293b;
+}
+
+/* Navigation bar */
+.topbar {
+    background: linear-gradient(120deg, #101827, #1e3a5f) !important;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.15);
+}
+
+/* Brand highlight */
+.brand-dot {
+    color: #38bdf8 !important;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(120deg, #ffffff, #dbeafe) !important;
+    border: 1px solid #bfdbfe !important;
+    border-radius: 18px;
+}
+
+/* Main panels */
+.panel {
+    background: #ffffff !important;
+    border: 1px solid #dbe3ed !important;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(30, 58, 95, 0.06);
+}
+
+/* Dashboard statistic cards */
+.stat-card {
+    background: linear-gradient(145deg, #ffffff, #eff6ff) !important;
+    border: 1px solid #dbeafe !important;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(30, 58, 95, 0.07);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 22px rgba(30, 58, 95, 0.12);
+}
+
+/* Dashboard numbers */
+.stat-value {
+    color: #1d4ed8;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #172554;
+}
+
+/* Total amount preview */
+.total-preview {
+    background: #dbeafe !important;
+    color: #1e40af !important;
+}
+
+/* Report filter section */
+.report-tools {
+    background: #eff6ff !important;
+    border-color: #bfdbfe !important;
+}
+
+/* Table header */
+.table thead th {
+    background: #e2e8f0;
+    color: #334155 !important;
+}
+
+/* Table row hover */
+.table tbody tr:hover {
+    background: #eff6ff;
+}
+
+/* Footer */
+footer {
+    color: #64748b;
+}
+
+/* ===== DASHBOARD BACKGROUND COLOR FIX ===== */
+
+/* Main page */
+body {
+    background: #e8eef7 !important;
+}
+
+/* Navigation bar */
+.topbar {
+    background: #101827 !important;
+}
+
+/* Hero / Welcome section */
+.hero {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe) !important;
+    border: 1px solid #93c5fd !important;
+}
+
+/* Dashboard main panels */
+.panel {
+    background: #ffffff !important;
+}
+
+/* Statistics cards */
+.stat-card {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff) !important;
+    border: 1px solid #93c5fd !important;
+}
+
+/* Report filter background */
+.report-tools {
+    background: #dbeafe !important;
+    border: 1px solid #93c5fd !important;
+}
+
+/* Total amount background */
+.total-preview {
+    background: #bfdbfe !important;
+}
+
+/* Table header background */
+.table thead th {
+    background: #dbeafe !important;
+}
+
+/* Table body */
+.table tbody tr {
+    background: #ffffff !important;
+}
+
+.table tbody tr:hover {
+    background: #eff6ff !important;
+}
+
+/* Form input backgrounds */
+.form-control {
+    background: #ffffff !important;
+}
+
+/* =====================================
+   OVERALL PAGE BACKGROUND
+===================================== */
+
+html,
+body {
+    background: #ede9fe !important;
+    min-height: 100%;
+}
+
+/* Main application background */
+body {
+    background: linear-gradient(135deg, #ede9fe, #e0e7ff) !important;
+}
+
+/* =====================================
+   BOOKING FORM AND DIRECTORY PANELS
+===================================== */
+
+.panel {
+    background: #ffffff !important;
+    border: 1px solid #ddd6fe !important;
+    border-radius: 18px !important;
+    box-shadow: 0 8px 25px rgba(76, 29, 149, 0.07) !important;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    background: linear-gradient(135deg, #f5f3ff, #ddd6fe) !important;
+    border: 1px solid #c4b5fd !important;
+}
+
+/* =====================================
+   SEARCH AND FILTER BACKGROUND
+===================================== */
+
+.report-tools {
+    background: #f5f3ff !important;
+    border: 1px solid #c4b5fd !important;
+    border-radius: 14px !important;
+}
+
+/* =====================================
+   BOOKING TABLE BACKGROUND
+===================================== */
+
+.table {
+    background: #ffffff !important;
+}
+
+.table thead th {
+    background: #ede9fe !important;
+    color: #4c1d95 !important;
+    border-color: #ddd6fe !important;
+}
+
+.table tbody td {
+    background: #ffffff !important;
+}
+
+.table tbody tr:hover td {
+    background: #f5f3ff !important;
+}
+
+/* =====================================
+   FORM INPUT BACKGROUND
+===================================== */
+
+.form-control {
+    background: #ffffff !important;
+    border-color: #cbd5e1 !important;
+}
+
+/* =====================================
+   TOTAL AMOUNT SECTION
+===================================== */
+
+.total-preview {
+    background: #ede9fe !important;
+    color: #5b21b6 !important;
+}
+
+/* =====================================
+   DASHBOARD STATISTIC CARDS
+===================================== */
+
+.stat-card {
+    background: linear-gradient(135deg, #ffffff, #f5f3ff) !important;
+    border: 1px solid #ddd6fe !important;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: transparent !important;
+}
+
+/* Booking panel background */
+.panel {
+    background: #e0f2fe !important;
+    border: 1px solid #bae6fd !important;
+    border-radius: 18px !important;
+    box-shadow: 0 8px 25px rgba(30, 64, 175, 0.08) !important;
+}
+
+/* Dashboard summary card text color */
+.stat-card,
+.stat-card .stat-label,
+.stat-card .stat-value,
+.stat-card p,
+.stat-card h1,
+.stat-card h2,
+.stat-card h3,
+.stat-card span {
+    color: #000000 !important;
+}
+
