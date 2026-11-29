@@ -15,3 +15,19 @@
 7.Search By Movie : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/searchByMovie.png
 
 8.Search By Customer : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/searchByCustomer.png
+
+9.Get All Records API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getRecordAPI.png
+
+10.Create New Record API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/createRecordAPI.png
+
+11.Delete a Record API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/deleteByIDAPI.png
+
+12.Update a Record API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/updateBookingAPI.png
+
+13.Get Record by Date API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getByDateAPI.png
+
+14.Get Record by Movie API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getByMovieAPI.png
+
+15.Get Record by ID API: https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getByIDAPI.png
+
+16.Get Record by Customer name API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getCustomerAPI.png
