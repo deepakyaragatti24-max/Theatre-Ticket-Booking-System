@@ -1,66 +1,33 @@
-# Theatre Ticket Booking Management System
+##---Output---##
 
-Spring Boot 3.3.5 / Java 17 / MySQL / Spring Data JPA / Bootstrap 5 / Vanilla JavaScript.
+1.Dashboard Image : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/dashboard%2Cpng.png
 
-## Features
-- Create, list, retrieve, update and cancel theatre bookings.
-- Reports by show date, movie name and customer name.
-- Server-side validation for required fields, seats, ticket price and HH:mm show time.
-- Total amount is calculated on the server: `seatsBooked * unitPrice`.
-- Responsive frontend served from Spring Boot static resources.
+2.Add Record : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/addRecord.png
 
-## Import into Spring Tools for Eclipse
-1. Extract `TheatreTicketBookingSystem.zip` to a folder.
-2. Open Spring Tools for Eclipse.
-3. Choose **File > Import > Maven > Existing Maven Projects**.
-4. Browse to the extracted `TheatreTicketBookingSystem` folder.
-5. Select the project and click **Finish**.
-6. Wait for Maven dependencies to finish downloading.
+3.Update Record : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/editRecord.png
 
-## MySQL setup
-The application uses database `theatre_booking_db`. It can be created automatically by the JDBC URL if the configured MySQL user has permission.
+4.Delete a Record : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/deleteRecord.png
 
-Open `src/main/resources/application.properties` and update:
-- `spring.datasource.username`
-- `spring.datasource.password`
+5.Get all Records : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getAllRecords.png
 
-Default configuration assumes MySQL on `localhost:3306`, username `root`, and an empty password. Change these values to match your installation.
+6.Search By Date : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/searchByDates.png
 
-The application creates/updates the `TheatreBookings` table using Hibernate (`ddl-auto=update`). The required columns from the project specification are present. An additional `UnitPrice DECIMAL(10,2)` column is included because the specification requires `TotalAmount = SeatsBooked × UnitPrice`, while UnitPrice is not listed among its original table columns.
+7.Search By Movie : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/searchByMovie.png
 
-## Run
-Right-click `TheatreTicketBookingApplication.java` > **Run As > Spring Boot App**.
+8.Search By Customer : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/searchByCustomer.png
 
-Open: http://localhost:8080/
+9.Get All Records API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getRecordAPI.png
 
-## REST API
-Base URL: `/api/v1/theatre-bookings`
+10.Create New Record API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/createRecordAPI.png
 
-| Method | Endpoint | Purpose |
-|---|---|---|
-| POST | `/api/v1/theatre-bookings` | Create booking |
-| GET | `/api/v1/theatre-bookings` | List bookings |
-| GET | `/api/v1/theatre-bookings/{id}` | Get booking |
-| PUT | `/api/v1/theatre-bookings/{id}` | Update booking |
-| DELETE | `/api/v1/theatre-bookings/{id}` | Cancel booking |
-| GET | `/api/v1/theatre-bookings/reports/date?showDate=2026-11-25` | Report by date |
-| GET | `/api/v1/theatre-bookings/reports/movie?movieName=Kantara` | Report by movie |
-| GET | `/api/v1/theatre-bookings/reports/customer?customerName=Deepak` | Report by customer |
+11.Delete a Record API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/deleteByIDAPI.png
 
-## Example POST JSON
-```json
-{
-  "customerName": "Deepak",
-  "movieName": "Kantara",
-  "showDate": "2026-11-25",
-  "showTime": "18:30",
-  "seatsBooked": 2,
-  "unitPrice": 180.00
-}
-```
-`totalAmount` is calculated by the backend and does not need to be sent.
+12.Update a Record API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/updateBookingAPI.png
 
-## Notes
-- Show time must use 24-hour `HH:mm` format, for example `18:30`.
-- DELETE returns HTTP 204 with an empty response body.
-- Bootstrap is loaded from the jsDelivr CDN, so the frontend needs internet access for Bootstrap styling.
+13.Get Record by Date API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getByDateAPI.png
+
+14.Get Record by Movie API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getByMovieAPI.png
+
+15.Get Record by ID API: https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getByIDAPI.png
+
+16.Get Record by Customer name API : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/getCustomerAPI.png
