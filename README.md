@@ -252,7 +252,7 @@ Developed as a college mini-project using Java, Spring Boot, and MySQL.
 
 **Home Page**
 
-<img width="1567" height="968" alt="image" src="https://github.com/user-attachments/assets/04f68bfc-a2d1-44bf-a539-fb8a07c9adb1" />
+<img width="1610" height="966" alt="image" src="https://github.com/user-attachments/assets/90b741da-1de8-4ba4-a40a-1b2b5f26d179" />
 
 **Add Booking**
 
