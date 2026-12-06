@@ -22,6 +22,7 @@
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg navbar-dark topbar">
         <div class="container">
+
             <a class="navbar-brand fw-bold" href="#">
                 CINEMA<span class="brand-dot">.</span>BOOK
             </a>
@@ -29,6 +30,7 @@
             <span class="navbar-text text-white-50">
                 Theatre Ticket Booking Management
             </span>
+
         </div>
     </nav>
 
@@ -114,7 +116,6 @@
                                 Customer name
                             </label>
 
-                            <!-- Updated Customer Name Validation -->
                             <input
                                 type="text"
                                 class="form-control"
@@ -127,20 +128,44 @@
 
                         </div>
 
-                        <!-- Movie Name -->
+                        <!-- Movie Name Dropdown -->
                         <div class="mb-3">
 
                             <label class="form-label" for="movieName">
                                 Movie name
                             </label>
 
-                            <input
-                                type="text"
-                                class="form-control"
+                            <select
+                                class="form-select"
                                 id="movieName"
-                                maxlength="100"
-                                placeholder="Enter movie name"
                                 required>
+
+                                <option value="" selected disabled>
+                                    Select a movie
+                                </option>
+
+                                <option value="KGF 2">KGF 2</option>
+                                <option value="Kantara">Kantara</option>
+                                <option value="Dune">Dune</option>
+                                <option value="Avatar 3">Avatar 3</option>
+                                <option value="Pushpa 2">Pushpa 2</option>
+                                <option value="Salaar">Salaar</option>
+                                <option value="Jawan">Jawan</option>
+                                <option value="Pathaan">Pathaan</option>
+                                <option value="Leo">Leo</option>
+                                <option value="Vikram">Vikram</option>
+                                <option value="RRR">RRR</option>
+                                <option value="Baahubali 2">Baahubali 2</option>
+                                <option value="Kalki 2898 AD">Kalki 2898 AD</option>
+                                <option value="Devara">Devara</option>
+                                <option value="Salaar 2">Salaar 2</option>
+                                <option value="Jailer">Jailer</option>
+                                <option value="Interstellar">Interstellar</option>
+                                <option value="Inception">Inception</option>
+                                <option value="Titanic">Titanic</option>
+                                <option value="The Dark Knight">The Dark Knight</option>
+
+                            </select>
 
                         </div>
 
